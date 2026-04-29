@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeCare Med Swiss</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .topbar {
+            background: #004aad;
+            color: white;
+            padding: 8px 20px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #004aad;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #004aad;
+            font-weight: 500;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: #eaf2ff;
+        }
+
+        #about, #contact {
+            padding: 60px 20px;
+        }
+
+        #about h2, #contact h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #004aad;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+        <span>Email: lifecaremedswiss@gmx.ch</span>
+        <span>WhatsApp: +41 76 748 77 69</span>
+    </div>
+
+    <header>
+        <div class="logo">LifeCare Med Swiss</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#produkte">Products</a>
+            <a href="#careers">Careers</a>
+            <a href="#contact">Contact</a>
+            <a href="Brochure_LifeCareMedSwiss.pdf" target="_blank">Download Brochure</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>LifeCare Med Swiss</h1>
+        <p>Innovative Lösungen für Urology & Medical Care</p>
+    </section>
+
+    <!-- ABOUT US zuerst -->
+    <section id="about">
+        <h2>About LifeCare Med Swiss</h2>
+        <p>
+            LifeCare Med Swiss ist ein Schweizer Unternehmen, das hochwertige, sichere und effiziente Medizinprodukte 
+            für Kliniken, Praxen und medizinische Fachkräfte bereitstellt. Unser Fokus liegt auf innovativen Lösungen 
+            im Bereich Urology und Gastroenterologie.
+        </p>
+
+        <h3>Unser Core Team</h3>
+        <ul>
+            <li>Medizintechnik</li>
+            <li>Klinische Anwendung</li>
+            <li>Qualitätsmanagement</li>
+            <li>Regulatory Affairs</li>
+            <li>Internationaler Einkauf & Supply Chain</li>
+            <li>Kundenservice & Schulung</li>
+        </ul>
+
+        <h3>RegCheck – Regulatory Services</h3>
+        <ul>
+            <li>Erstellung technischer Dokumentationen (bis zu 80% schneller)</li>
+            <li>Registrierung von Medizinprodukten in internationalen Ländern</li>
+            <li>Regulatory‑Compliance‑Prüfungen</li>
+            <li>Begleitung von Audits & Inspektionen</li>
+            <li>Klinische Bewertungen & PMS‑Systemen</li>
+        </ul>
+
+        <h3>Unsere Vision</h3>
+        <p>
+            Unsere Vision ist es, ein strategischer Partner für Distributoren, Händler, private und staatliche 
+            Krankenhäuser, Kliniken und Arztpraxen zu sein – weltweit. Wir stehen für effiziente Preise, höchste 
+            Qualitätsstandards, transparente Lieferketten, schnelle Verfügbarkeit, regulatorische Sicherheit und 
+            nachhaltige, langfristige Partnerschaften.
+        </p>
+    </section>
+
+    <!-- PRODUKTE danach -->
+    <section id="produkte">
+        <h2>Unsere Produkte</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/biteblock.jpg" alt="Bite Block">
+                <h3>Bite Block</h3>
+                <p>Der LifeCare Bite Block schützt Patienten und Instrumente während urologischer Eingriffe.</p>
+                <ul>
+                    <li>Weiches, patientenfreundliches Material</li>
+                    <li>Sicherer Halt</li>
+                    <li>Einmalprodukt für maximale Hygiene</li>
+                    <li>Verschiedene Größen verfügbar</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <img src="images/cleaningbrush.jpg" alt="Cleaning Brush">
+                <h3>Cleaning Brush</h3>
+                <p>Die LifeCare Cleaning Brush ermöglicht eine gründliche Reinigung von urologischen Instrumenten.</p>
+                <ul>
+                    <li>Flexible, robuste Borsten</li>
+                    <li>Effektive Entfernung von Rückständen</li>
+                    <li>Einmal- oder Mehrwegvarianten</li>
+                    <li>Ergonomischer Griff</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <img src="images/colonoscopy-pants.jpg" alt="Colonoscopy Pants">
+                <h3>Colonoscopy Pants</h3>
+                <p>Komfortable und hygienische Untersuchungshosen für Patienten.</p>
+                <ul>
+                    <li>Hygienisch & angenehm zu tragen</li>
+                    <li>Elastischer Bund</li>
+                    <li>Praktische Öffnung für Untersuchungen</li>
+                    <li>Einheitsgröße oder verschiedene Größen</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CSS direkt UNTER Produkte -->
+    <style>
+        #produkte {
+            padding: 60px 20px;
+            background: #f7f9fc;
+        }
+
+        #produkte h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #004aad;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #003a8c;
+        }
+
+        .product-card p {
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        .product-card ul {
+            padding-left: 20px;
+            color: #333;
+        }
+
+        .product-card ul li {
+            margin-bottom: 6px;
+        }
+    </style>
+
+    <section id="contact">
+        <h2>Kontakt</h2>
+        <p>Email: lifecaremedswiss@gmx.ch</p>
+        <p>WhatsApp: +41 76 748 77 69</p>
+    </section>
+
+</body>
